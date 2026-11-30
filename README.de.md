@@ -2,6 +2,14 @@
 
 [English](README.md) · [Русский](README.ru.md) · **Deutsch**
 
+> **Dieses Projekt ist archiviert.** Es geht als [burrow](https://github.com/Aladex/burrow) weiter: ein
+> WireGuard-Client für OpenWrt für Proton VPN, NordVPN, Mullvad und jede
+> WireGuard-`.conf`. Zum Umstieg dieses Paket entfernen und burrow installieren,
+> siehe [Umstieg von protonvpn-wireguard oder nordvpn-wireguard](https://github.com/Aladex/burrow/blob/master/README.de.md#umstieg-von-protonvpn-wireguard-oder-nordvpn-wireguard).
+> burrow übernimmt die alten Einstellungen nicht: neu anmelden und die
+> Instanzen einrichten. Dieses Repository und sein Paket-Feed bleiben, wie sie
+> sind, und bekommen keine Updates mehr.
+
 Richtet den WireGuard-Dienst (NordLynx) von NordVPN unter OpenWrt ein — mit
 einmaligem Zugangsdaten-Austausch, einem Standort-Set zum Verbinden und Rotieren
 (ganze Länder oder einzelne Städte, einschließlich Double VPN und Onion over
